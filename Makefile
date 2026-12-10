@@ -1,5 +1,5 @@
 SHELL := /bin/sh
-GNO_REF := v1.6.0-rc.1
+GNO_REF := v1.8.1-rc.1
 CACHE := $(CURDIR)/.cache
 GNO_STORE := $(CACHE)/gno-$(GNO_REF)
 GNO := $(GNO_STORE)/gno
@@ -12,7 +12,7 @@ GNO_TEST_FLAGS ?=
 TOOLS := .tools
 GNO_CHECKOUT ?= https://github.com/gnolang/gno
 GNO_SRC_STAMP := $(TOOLS)/gno-src-$(GNO_REF).stamp
-TX_INDEXER_VERSION := v1.3.0
+TX_INDEXER_VERSION := v1.5.0
 NS ?=
 PNPM_STAMP := node_modules/.modules.yaml
 
